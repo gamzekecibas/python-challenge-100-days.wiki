@@ -1,0 +1,2 @@
+[#Day1](https://github.com/gamzekecibas/python-challenge-100-days/tree/main/day-1) of [#100DaysOfPython](https://www.udemy.com/course/100-days-of-code/) completed!  
+It is an entertaining recall study about using string & user input.
